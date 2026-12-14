@@ -1,0 +1,4 @@
+# Keep the existing form namespace across the upgrade.
+- insert:
+    - id: dsh-context
+      name: dsh-smart-context

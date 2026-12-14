@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Smart Context",
+    "description": "Control tool output, distinguish model latency from job waits, and track context, caching and native compaction."
+  }
+}
