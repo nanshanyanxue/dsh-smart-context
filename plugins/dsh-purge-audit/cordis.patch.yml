@@ -1,0 +1,3 @@
+- insert:
+    - id: purge-audit
+      name: dsh-purge-audit
